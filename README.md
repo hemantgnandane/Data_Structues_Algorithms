@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1021-remove-outermost-parentheses](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1021-remove-outermost-parentheses) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1668-maximum-repeating-substring](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1668-maximum-repeating-substring) |
 | [1816-truncate-sentence](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1816-truncate-sentence) |
 | [1903-largest-odd-number-in-string](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1903-largest-odd-number-in-string) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0931-minimum-falling-path-sum) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1668-maximum-repeating-substring](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1668-maximum-repeating-substring) |
 ## Math
 |  |
