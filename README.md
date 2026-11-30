@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0739-daily-temperatures](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0746-min-cost-climbing-stairs) |
+| [0931-minimum-falling-path-sum](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0994-rotting-oranges) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1816-truncate-sentence](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1816-truncate-sentence) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0746-min-cost-climbing-stairs) |
+| [0931-minimum-falling-path-sum](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0931-minimum-falling-path-sum) |
 | [1668-maximum-repeating-substring](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1668-maximum-repeating-substring) |
 ## Math
 |  |
@@ -319,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0063-unique-paths-ii) |
+| [0931-minimum-falling-path-sum](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0994-rotting-oranges) |
 ## Interactive
 |  |
