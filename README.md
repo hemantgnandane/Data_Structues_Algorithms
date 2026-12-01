@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0044-wildcard-matching](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0072-edit-distance) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0044-wildcard-matching) |
 | [0062-unique-paths](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0063-unique-paths-ii) |
 | [0072-edit-distance](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0072-edit-distance) |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0024-swap-nodes-in-pairs) |
+| [0044-wildcard-matching](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0044-wildcard-matching) |
 | [0203-remove-linked-list-elements](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0234-palindrome-linked-list) |
@@ -274,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0044-wildcard-matching) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1903-largest-odd-number-in-string](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1903-largest-odd-number-in-string) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/2078-two-furthest-houses-with-different-colors) |
