@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0033-search-in-rotated-sorted-array) |
+| [0045-jump-game-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0063-unique-paths-ii) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0045-jump-game-ii) |
 | [0062-unique-paths](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0063-unique-paths-ii) |
 | [0072-edit-distance](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0072-edit-distance) |
@@ -278,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0045-jump-game-ii) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1903-largest-odd-number-in-string](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1903-largest-odd-number-in-string) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/2078-two-furthest-houses-with-different-colors) |
