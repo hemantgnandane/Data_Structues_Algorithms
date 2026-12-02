@@ -6,7 +6,7 @@ class Solution {
 
         for(int i = n-2; i>=0; i--){
             if((n-i-1)<=nums[i]) dp[i] = 1;
-            else if(nums[i] == 0) dp[i] =  1001;
+            else if(nums[i] == 0) dp[i] =  Integer.MAX_VALUE - 1001;
             else{
                 int min = Integer.MAX_VALUE;
                 for(int j = 1; j<=nums[i]; j++){
