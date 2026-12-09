@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0063-unique-paths-ii) |
+| [0078-subsets](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0088-merge-sorted-array) |
 | [0119-pascals-triangle-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0120-triangle) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0268-missing-number) |
@@ -419,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0494-target-sum) |
 ## Binary Lifting
