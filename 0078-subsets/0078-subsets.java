@@ -7,8 +7,8 @@ class Solution {
     }
 
     public void backtrack(int[] nums, List<List<Integer>> list, int start, List<Integer> arr){
-        List<Integer> copy = new ArrayList<>(arr);
-        list.add(copy);
+        
+        list.add(new ArrayList<>(arr));
         for(int i = start; i<nums.length; i++){
             arr.add(nums[i]);
             backtrack(nums, list, i+1, arr);
