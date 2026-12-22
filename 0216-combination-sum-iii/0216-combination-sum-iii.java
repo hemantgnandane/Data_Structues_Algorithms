@@ -24,7 +24,7 @@ class Solution {
     }
 
     public void solve(int k, int n, int j, int sum, List<List<Integer>> list, List<Integer> arr){
-        if(sum>n || arr.size() > k || j > 9) return;
+        if(sum>n || arr.size() > k || j > 10) return;
         arr.sort(null);
         if(arr.size() == k && sum == n && !list.contains(arr)) list.add(new ArrayList<>(arr));
 
