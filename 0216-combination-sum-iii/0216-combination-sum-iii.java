@@ -3,8 +3,8 @@ class Solution {
         List<List<Integer>> list = new ArrayList<>();
         List<Integer> arr = new ArrayList<>();
 
-        // solve(k, n, 1, 0, list, arr);
-        recc(k, n, 0, 1, list, arr);
+        solve(k, n, 1, 0, list, arr);
+        // recc(k, n, 0, 1, list, arr);
         return list;
 
     }
