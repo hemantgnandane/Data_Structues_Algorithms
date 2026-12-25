@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0283-move-zeroes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0455-assign-cookies](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0496-next-greater-element-i) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0392-is-subsequence) |
+| [0455-assign-cookies](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0455-assign-cookies) |
 | [0541-reverse-string-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0647-palindromic-substrings) |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0455-assign-cookies](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0455-assign-cookies) |
 | [1029-two-city-scheduling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1029-two-city-scheduling) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -303,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0044-wildcard-matching](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0045-jump-game-ii) |
+| [0455-assign-cookies](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0455-assign-cookies) |
 | [1029-two-city-scheduling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1029-two-city-scheduling) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1903-largest-odd-number-in-string](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1903-largest-odd-number-in-string) |
@@ -487,4 +491,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1029-two-city-scheduling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1029-two-city-scheduling) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
