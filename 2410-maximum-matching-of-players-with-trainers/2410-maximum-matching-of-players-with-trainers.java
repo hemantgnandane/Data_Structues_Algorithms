@@ -6,15 +6,18 @@ class Solution {
         Arrays.sort(g);
         Arrays.sort(s);
 
-        for(int i = 0; i<g.length; i++){
-            for(int j = k; j<s.length; j++){
-                if(g[i] <= s[j]){
-                    count++;
-                    k=j+1;
-                    break;
-                }
-            }
+       int l = 0; 
+       int r = 0;
+
+       while(l<g.length && r<s.length){
+        if(s[r]>= g[l]){
+            l++;
+            r++;
+            count++;
         }
+        else
+            r++;
+       }
 
         return count;
     }
