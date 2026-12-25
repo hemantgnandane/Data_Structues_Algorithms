@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0739-daily-temperatures](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0746-min-cost-climbing-stairs) |
+| [0860-lemonade-change](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0860-lemonade-change) |
 | [0931-minimum-falling-path-sum](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0994-rotting-oranges) |
 | [1029-two-city-scheduling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1029-two-city-scheduling) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0045-jump-game-ii) |
 | [0455-assign-cookies](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0860-lemonade-change) |
 | [1029-two-city-scheduling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1029-two-city-scheduling) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1903-largest-odd-number-in-string](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1903-largest-odd-number-in-string) |
