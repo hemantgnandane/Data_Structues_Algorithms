@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0647-palindromic-substrings) |
+| [0763-partition-labels](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0763-partition-labels) |
 | [0876-middle-of-the-linked-list](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0876-middle-of-the-linked-list) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1721-swapping-nodes-in-a-linked-list) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0567-permutation-in-string) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0647-palindromic-substrings](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0647-palindromic-substrings) |
+| [0763-partition-labels](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0763-partition-labels) |
 | [0771-jewels-and-stones](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0796-rotate-string) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1003-check-if-word-is-valid-after-substitutions) |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0567-permutation-in-string) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0763-partition-labels](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0763-partition-labels) |
 | [0771-jewels-and-stones](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0771-jewels-and-stones) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
@@ -317,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0045-jump-game-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0455-assign-cookies](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0455-assign-cookies) |
+| [0763-partition-labels](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0763-partition-labels) |
 | [0860-lemonade-change](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0860-lemonade-change) |
 | [1029-two-city-scheduling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1029-two-city-scheduling) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1221-split-a-string-in-balanced-strings) |
