@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0216-combination-sum-iii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0216-combination-sum-iii) |
 | [0268-missing-number](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0283-move-zeroes) |
+| [0435-non-overlapping-intervals](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0485-max-consecutive-ones) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0392-is-subsequence) |
+| [0435-non-overlapping-intervals](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0647-palindromic-substrings) |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0268-missing-number) |
+| [0435-non-overlapping-intervals](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0455-assign-cookies) |
 | [1029-two-city-scheduling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1029-two-city-scheduling) |
@@ -319,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0045-jump-game-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0435-non-overlapping-intervals](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0455-assign-cookies) |
 | [0763-partition-labels](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0763-partition-labels) |
 | [0860-lemonade-change](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0860-lemonade-change) |
