@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0135-candy](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0152-maximum-product-subarray) |
@@ -328,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0045-jump-game-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0135-candy](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0135-candy) |
 | [0435-non-overlapping-intervals](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0621-task-scheduler) |
