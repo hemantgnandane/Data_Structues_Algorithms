@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0994-rotting-oranges) |
 | [1029-two-city-scheduling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1029-two-city-scheduling) |
+| [1094-car-pooling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1094-car-pooling) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1816-truncate-sentence](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1816-truncate-sentence) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1848-minimum-distance-to-the-target-element) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0621-task-scheduler) |
 | [1029-two-city-scheduling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1029-two-city-scheduling) |
+| [1094-car-pooling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1094-car-pooling) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -345,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1094-car-pooling) |
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/2138-divide-a-string-into-groups-of-size-k) |
 | [2460-apply-operations-to-an-array](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/2460-apply-operations-to-an-array) |
 ## Queue
@@ -525,4 +528,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0621-task-scheduler) |
+| [1094-car-pooling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1094-car-pooling) |
+## Prefix Sum
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1094-car-pooling) |
 <!---LeetCode Topics End-->
