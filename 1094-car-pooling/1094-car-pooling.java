@@ -19,11 +19,11 @@ class Solution {
         for(int i = 0; i< m; i++){
             cap = cap + arr[i];
             System.out.println(cap);
-            if(cap < 0 || cap > capacity) return false;
+            if( cap > capacity) return false;
         }
 
         
-        if(cap < 0 || cap > capacity) return false;
+        if(cap > capacity) return false;
         return true;
 
        
