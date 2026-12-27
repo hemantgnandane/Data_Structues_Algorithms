@@ -1,22 +1,32 @@
 class Solution {
     public int candy(int[] arr) {
         int n = arr.length;
-        int[] aL = new int[n];
-        int[] aR = new int[n];
-        Arrays.fill(aL, 1);
-        Arrays.fill(aR, 1);
-        
-        for(int i = 1; i<n; i++)
-            if(arr[i-1] < arr[i]) aL[i] = aL[i-1] + 1;
+        int ans = n;
+        int i = 1;
 
-        for(int i = n-2; i>=0; i--){
-            if(arr[i] > arr[i+1]) aR[i] = aR[i+1] + 1;
+        while(i < n){
+            if(arr[i-1] == arr[i]){
+                i++;
+                continue;
+            }
+
+            int up = 0;
+            while(i < n && arr[i-1] < arr[i]){
+                up = up + 1;
+                ans = ans + up;
+                i++;
+            }
+
+            int down = 0;
+            while(i<n && arr[i-1] > arr[i]){
+                down++;
+                ans = ans + down;
+                i++;
+            }
+
+            ans = ans - Math.min(up, down);
         }
 
-        int sum = 0;
-        for(int i = 0; i<n; i++)
-            sum = sum + Math.max(aL[i], aR[i]);
-
-        return sum;
+        return ans;
     }
 }
