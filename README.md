@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0063-unique-paths-ii) |
+| [0070-climbing-stairs](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0072-edit-distance) |
 | [0119-pascals-triangle-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0120-triangle) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0268-missing-number) |
@@ -266,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0509-fibonacci-number) |
 ## Linked List
 |  |
