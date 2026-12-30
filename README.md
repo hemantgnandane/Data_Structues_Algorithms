@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0216-combination-sum-iii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0216-combination-sum-iii) |
 | [0268-missing-number](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0283-move-zeroes) |
+| [0322-coin-change](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0455-assign-cookies) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0494-target-sum) |
@@ -390,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0322-coin-change) |
 | [0994-rotting-oranges](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0994-rotting-oranges) |
 ## Matrix
 |  |
@@ -503,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
@@ -542,4 +546,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1094-car-pooling) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
