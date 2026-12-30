@@ -1,36 +1,20 @@
 class Solution {
-
     public int coinChange(int[] coins, int amt) {
-        int n = coins.length;
-        int[] dp = new int[amt + 1];
-        // Arrays.fill(dp, -1);
-        return solve(coins, amt, dp);
-    }
-
-    public int solve(int[] coins, int amt, int[] dp) {
-    
-
         if (amt == 0)
             return 0;
-        if (amt < 0)
-            return -1;
-        int min = Integer.MAX_VALUE;
-
-    if(dp[amt] != 0) return dp[amt];
-
-        for (int i = 0; i < coins.length; i++) {
-            int a = solve(coins, amt - coins[i], dp);
-            if (a != -1)
-                min = Math.min(min, 1 + a);
-            // else min = Integer.MAX_VALUE;
+        int[] dp = new int[amt + 1];
+        Arrays.fill(dp, Integer.MAX_VALUE);
+        System.out.println(Arrays.toString(dp));
+        dp[0] = 0;
+        for (int i = 1; i < amt + 1; i++) {
+            
+            for (int j = 0; j < coins.length; j++) {
+                if (i - coins[j] >= 0 && dp[i - coins[j]] != Integer.MAX_VALUE)
+                dp[i] = Math.min(dp[i], 1 + dp[i - coins[j]]);
+            }
         }
-
-        // System.out.println(min);
-
-        if (min == Integer.MAX_VALUE) {
-    return dp[amt] = -1;
-} else {
-    return dp[amt] = min;
-}
+        System.out.println(Arrays.toString(dp));
+        if(dp[amt] == Integer.MAX_VALUE) return -1;
+      return dp[amt];
     }
 }
