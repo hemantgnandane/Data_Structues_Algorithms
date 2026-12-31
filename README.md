@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2788-split-strings-by-separator](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/2788-split-strings-by-separator) |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 | [2942-find-words-containing-character](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/2942-find-words-containing-character) |
+| [3498-reverse-degree-of-a-string](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/3498-reverse-degree-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 ## Dynamic Programming
 |  |
@@ -364,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1094-car-pooling](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/1094-car-pooling) |
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/2138-divide-a-string-into-groups-of-size-k) |
 | [2460-apply-operations-to-an-array](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/2460-apply-operations-to-an-array) |
+| [3498-reverse-degree-of-a-string](https://github.com/hemantgnandane/Data_Structues_Algorithms/tree/master/3498-reverse-degree-of-a-string) |
 ## Queue
 |  |
 | ------- |
